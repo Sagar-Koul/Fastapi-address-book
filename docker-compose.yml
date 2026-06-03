@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - data_volume:/app/data
+    environment:
+      - DATABASE_URL=sqlite:////app/data/addressbook.db
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+
+volumes:
+  data_volume:
