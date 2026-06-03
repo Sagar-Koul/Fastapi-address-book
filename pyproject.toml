@@ -1,0 +1,5 @@
+[project]
+name = "address-book"
+version = "1.0.0"
+description = "A FastAPI address book application with geospatial proximity search"
+requires-python = ">=3.10"
